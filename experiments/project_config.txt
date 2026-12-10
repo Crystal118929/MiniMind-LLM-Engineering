@@ -1,0 +1,29 @@
+Project: MiniMind LLM Training and Deployment
+
+Hardware:
+GPU: NVIDIA RTX 3090 24GB
+
+Environment:
+Python: 3.10
+PyTorch: 2.5.1+cu121
+Transformers: 4.57.6
+
+Model:
+Hidden Size: 768
+Transformer Layers: 8
+Model Parameters: approximately 64M
+
+Training:
+1. Pretraining: 1 epoch
+2. Full SFT: 1 epoch
+3. LoRA Fine-tuning: 1 epoch
+4. LoRA Rank: 8
+5. LoRA Alpha: 16
+
+Deployment:
+FastAPI: 8998
+Streamlit: 8501
+API: /v1/chat/completions
+
+Base Model: full_sft_768.pth
+LoRA Adapter: lora_pipeline_768.pth

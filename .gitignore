@@ -1,6 +1,53 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+envs/
+.venv/
+venv/
+
+# Training datasets
+dataset/*.jsonl
+dataset/*.csv
+dataset/*.parquet
+
+# Model weights
+out/*.pth
+checkpoints/
+*.safetensors
+*.bin
+
+# Logs and temporary files
+logs/*.log
+*.tmp
+tmp/
+pip-cache/
+modelscope-cache/
+
+# Experiment caches
+wandb/
+swanlog/
+.cache/
+
+# OS and IDE
 .DS_Store
-out
-website/
-docs-minimind/
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# ModelScope metadata
+dataset/.msc
+dataset/.mv
+
+# Generated datasets and artifacts
+dataset/lora_pipeline_subset.jsonl
+results/*.pth
+results/*.log
