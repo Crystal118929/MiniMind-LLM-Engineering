@@ -52,3 +52,24 @@ dataset/lora_pipeline_subset.jsonl
 results/*.pth
 results/*.log
 results/review_key.json
+
+# Private evaluation data
+results/review_key.json
+results/manual_review.csv
+results/manual_review_blind.csv
+
+# Temporary debugging scripts
+evaluation/debug_*.py
+evaluation/analyze_generated_code.py
+evaluation/extract_code.py
+evaluation/static_code_analysis.py
+
+# Generated intermediate outputs
+results/code_eval/
+results/chat_format_generation.json
+results/eos_format_ablation.json
+results/eos_model_comparison.json
+results/prompt_ablation.json
+
+# Runtime logs
+logs/
