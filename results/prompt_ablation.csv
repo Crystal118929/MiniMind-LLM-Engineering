@@ -1,0 +1,8 @@
+﻿stage,addition,input_tokens,eos_probability,eos_rank
+P0_base,请实现快速排序。,6,4.4119005906395614e-05,567
+P1_signature,函数签名必须是 def quick_sort(arr):。,19,0.004542428534477949,43
+P2_no_builtin,不能使用 sorted()、sort() 或其他内置排序函数。,34,0.07883132994174957,1
+P3_algorithm,必须使用快速排序算法。,40,0.1840614527463913,1
+P4_edge_cases,支持空列表、重复元素和负数。,50,0.3026411235332489,1
+P5_return,返回排序后的新列表。,56,0.21908852458000183,1
+P6_format,只输出完整 Python 代码，不要解释。,66,0.39378130435943604,1
