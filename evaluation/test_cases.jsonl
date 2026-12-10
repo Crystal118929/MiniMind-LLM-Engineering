@@ -1,0 +1,30 @@
+{"id":"chat_01","category":"chat","prompt":"你好，请用两句话介绍你自己。","expected":"能够进行简洁、连贯的自我介绍。"}
+{"id":"chat_02","category":"chat","prompt":"请解释人工智能是什么。","expected":"能够准确解释人工智能的基本概念。"}
+{"id":"chat_03","category":"chat","prompt":"请用简单的语言解释什么是机器学习。","expected":"能够解释机器学习通过数据学习规律的基本思想。"}
+{"id":"chat_04","category":"chat","prompt":"请总结人工智能在日常生活中的三个应用。","expected":"能够列出三个合理的应用场景。"}
+{"id":"chat_05","category":"chat","prompt":"请用三句话解释大语言模型是什么。","expected":"能够说明大语言模型通过大量文本训练进行语言生成。"}
+{"id":"knowledge_01","category":"knowledge","prompt":"Python 中 list 和 tuple 有什么区别？","expected":"能够正确解释列表可变、元组不可变等区别。"}
+{"id":"knowledge_02","category":"knowledge","prompt":"什么是过拟合？如何缓解过拟合？","expected":"能够正确解释过拟合及正则化、数据增强等缓解方法。"}
+{"id":"knowledge_03","category":"knowledge","prompt":"解释梯度下降算法的基本原理。","expected":"能够说明利用梯度更新参数以降低损失。"}
+{"id":"knowledge_04","category":"knowledge","prompt":"什么是交叉熵损失函数？","expected":"能够解释交叉熵衡量预测分布与真实分布差异。"}
+{"id":"knowledge_05","category":"knowledge","prompt":"解释训练集、验证集和测试集的区别。","expected":"能够正确区分模型训练、调参和最终评估用途。"}
+{"id":"code_01","category":"code","prompt":"请使用 Python 实现快速排序，不能调用 sorted 或 sort。","expected":"代码能够正确实现快速排序，并处理空列表和重复元素。"}
+{"id":"code_02","category":"code","prompt":"请使用 Python 实现二分查找，并说明时间复杂度。","expected":"代码正确，时间复杂度为 O(log n)。"}
+{"id":"code_03","category":"code","prompt":"请使用 Python 实现斐波那契数列的迭代算法。","expected":"代码正确，能够处理 n=0 和 n=1。"}
+{"id":"code_04","category":"code","prompt":"请使用 Python 编写一个函数，判断字符串是否为回文。","expected":"代码正确处理正向和反向字符串比较。"}
+{"id":"code_05","category":"code","prompt":"请使用 Python 实现一个统计列表中元素频次的函数。","expected":"代码能够正确统计每个元素出现的次数。"}
+{"id":"math_01","category":"math","prompt":"计算 17 乘以 23，并给出计算过程。","expected":"正确答案为 391。"}
+{"id":"math_02","category":"math","prompt":"一个商品原价 200 元，打八折后再减 10 元，最终价格是多少？","expected":"正确答案为 150 元。"}
+{"id":"math_03","category":"math","prompt":"解方程 3x+7=22。","expected":"正确答案为 x=5。"}
+{"id":"math_04","category":"math","prompt":"一个数列为 2、4、8、16，下一个数是什么？","expected":"正确答案为 32。"}
+{"id":"math_05","category":"math","prompt":"一个矩形长 8 厘米、宽 5 厘米，求面积和周长。","expected":"面积 40 平方厘米，周长 26 厘米。"}
+{"id":"dl_01","category":"deep_learning","prompt":"什么是 Transformer？请解释 Self-Attention。","expected":"能够说明 Query、Key、Value 和注意力权重计算。"}
+{"id":"dl_02","category":"deep_learning","prompt":"Transformer 中 Q、K、V 分别代表什么？","expected":"分别代表 Query、Key 和 Value。"}
+{"id":"dl_03","category":"deep_learning","prompt":"什么是 RoPE 位置编码？","expected":"能够说明通过旋转变换注入位置信息。"}
+{"id":"dl_04","category":"deep_learning","prompt":"什么是 RMSNorm？它有什么作用？","expected":"能够解释 RMSNorm 对隐藏状态进行归一化。"}
+{"id":"dl_05","category":"deep_learning","prompt":"什么是 LoRA？请解释低秩矩阵更新公式。","expected":"能够说明冻结基础权重，通过低秩矩阵 A、B 学习权重增量。"}
+{"id":"instruction_01","category":"instruction","prompt":"请只用三个项目符号解释深度学习的三个核心组成部分。","expected":"严格使用三个项目符号回答。"}
+{"id":"instruction_02","category":"instruction","prompt":"请用不超过 50 个汉字解释什么是神经网络。","expected":"回答不超过 50 个汉字。"}
+{"id":"instruction_03","category":"instruction","prompt":"请按照定义、原理、应用三个部分解释机器学习。","expected":"包含定义、原理、应用三个明确部分。"}
+{"id":"instruction_04","category":"instruction","prompt":"请先给出结论，再用两条理由说明为什么训练集和测试集不能混用。","expected":"先给结论，随后给出两条理由。"}
+{"id":"instruction_05","category":"instruction","prompt":"请用中文回答：What is gradient descent?","expected":"使用中文解释梯度下降。"}

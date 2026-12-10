@@ -1,0 +1,20 @@
+{
+  "Pretrain": {
+    "samples": 30,
+    "mean_latency_seconds": 1.0085,
+    "mean_tokens_per_second": 101.12,
+    "mean_repetition_ratio": 0.4047
+  },
+  "Full_SFT": {
+    "samples": 30,
+    "mean_latency_seconds": 1.2065,
+    "mean_tokens_per_second": 103.22,
+    "mean_repetition_ratio": 0.3664
+  },
+  "Full_SFT_LoRA": {
+    "samples": 30,
+    "mean_latency_seconds": 1.4056,
+    "mean_tokens_per_second": 88.72,
+    "mean_repetition_ratio": 0.3612
+  }
+}
