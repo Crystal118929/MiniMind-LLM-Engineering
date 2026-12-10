@@ -1,0 +1,531 @@
+﻿model,latency,ttft,tokens,eos,response,decode_tps,run
+Pretrain,1.2599318902939558,0.008685693144798279,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",102.2980132060625,1
+Pretrain,1.2803488168865442,0.008786122314631939,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",100.6635382953672,2
+Pretrain,1.2727351617068052,0.009146058931946754,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",101.29875267118899,3
+Pretrain,1.2524959482252598,0.008771637454628944,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",102.91669857340749,4
+Pretrain,1.260502208955586,0.008739051409065723,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",102.25576558019367,5
+Pretrain,1.2810530411079526,0.008823568932712078,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",100.61078036586227,6
+Pretrain,1.2828156417235732,0.009395635686814785,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",100.51671828085381,7
+Pretrain,1.2524522133171558,0.0088456766679883,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",102.92644516398995,8
+Pretrain,1.249891646206379,0.008720162324607372,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",103.12837642682476,9
+Pretrain,1.255302032455802,0.008749565109610558,128,False,"Self-Attention
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Query
+Key
+Value
+
+Qu",102.68320295615119,10
+Full_SFT,1.3159828493371606,0.009134018793702126,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",97.94552897657694,1
+Full_SFT,1.3164862925186753,0.00918648112565279,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",97.9117405850512,2
+Full_SFT,1.3138117995113134,0.009189131669700146,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",98.11265981739001,3
+Full_SFT,1.2999546844512224,0.00982673279941082,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",99.2149653343419,4
+Full_SFT,1.2601159969344735,0.008804136887192726,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",102.29264509261786,5
+Full_SFT,1.32190484367311,0.009205465205013752,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",97.50899718515475,6
+Full_SFT,1.320558368228376,0.008794371969997883,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",97.57852812327673,7
+Full_SFT,1.3007955634966493,0.009172599762678146,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",99.1001271996303,8
+Full_SFT,1.2966014863923192,0.008901899680495262,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",99.40206653855617,9
+Full_SFT,1.3137802528217435,0.008800076320767403,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",98.08578115202063,10
+Full_SFT_LoRA,1.4869000473991036,0.010633377358317375,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",86.7052021139674,1
+Full_SFT_LoRA,1.5410100053995848,0.0118369460105896,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",83.70537213828786,2
+Full_SFT_LoRA,1.478881711140275,0.010219921357929707,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",87.15417047717263,3
+Full_SFT_LoRA,1.4836361268535256,0.010531218722462654,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",86.8912996579411,4
+Full_SFT_LoRA,1.5195486228913069,0.010593883693218231,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",84.82693130214342,5
+Full_SFT_LoRA,1.4518978325650096,0.011043776758015156,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",88.8362006437284,6
+Full_SFT_LoRA,1.4936729269102216,0.010664856061339378,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",86.31106095513834,7
+Full_SFT_LoRA,1.484850186854601,0.010740650817751884,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",86.83208192528802,8
+Full_SFT_LoRA,1.4123495183885098,0.010058240965008736,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",91.27918148017059,9
+Full_SFT_LoRA,1.4841355178505182,0.01029021106660366,128,False,"Transformer 是一种用于构建和运行 Transformer 应用的脚本语言。它主要用于构建、运行和部署 Transformer 应用，以实现自动化、自动化和可扩展的功能。
+
+### Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。Transformer 主要用于构建 Transformer 应用，它将 Transformer 应用的功能和特性进行了优化和扩展。
+
+### 工作原理
+
+1. ** Trans",86.84764907879611,10
